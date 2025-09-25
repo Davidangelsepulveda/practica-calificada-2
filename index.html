@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Registro | Epic Clone</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+        body {
+        background-color: #121212;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .form-container {
+      width: 350px;
+      padding: 40px;
+      background-color: #1c1c1c;
+      border-radius: 5px;
+    }
+
+    .form-container h2 {
+      margin-bottom: 20px;
+      font-size: 18px;
+      text-transform: uppercase;
+    }
+
+    .form-container select,
+    .form-container input[type="text"],
+    .form-container input[type="email"],
+    .form-container input[type="password"] {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      background-color: #2a2a2a;
+      border: none;
+      color: #fff;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+
+    .name-fields {
+      display: flex;
+      gap: 10px;
+    }
+
+    .name-fields input {
+      flex: 1;
+    }
+
+    .checkbox-group {
+      margin-bottom: 15px;
+      font-size: 13px;
+    }
+
+    .checkbox-group input {
+      margin-right: 10px;
+    }
+
+    .checkbox-group label {
+      color: #ccc;
+    }
+
+    .checkbox-group a {
+      color: #00aaff;
+      text-decoration: none;
+    }
+
+    .form-container button {
+      width: 100%;
+      padding: 12px;
+      background-color: #2a2a2a;
+      border: none;
+      color: #555;
+      font-size: 15px;
+      border-radius: 4px;
+      cursor: not-allowed; 
+    }
+
+    .footer-links {
+      margin-top: 20px;
+      text-align: center;
+      font-size: 13px;
+      color: #999;
+    }
+
+    .footer-links a {
+      color: #00aaff;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Registrarse</h2>
+
+    <form action="#">
+      <select name="pais" required>
+        <option value="">Selecciona tu país</option>
+        <option value="argentina">Argentina</option>
+        <option value="chile">Chile</option>
+        <option value="bolivia">Bolivia</option>
+        <option value="usa">Estados Unidos</option>
+      </select>
+
+      <div class="name-fields">
+        <input type="text" placeholder="*Nombre" required />
+        <input type="text" placeholder="*Apellidos" required />
+      </div>
+
+      <input type="text" placeholder="*Nombre de usuario" required />
+      <input type="email" placeholder="*Dirección de correo electrónico" required />
+      <input type="password" placeholder="*Contraseña" required />
+
+      <div class="checkbox-group">
+        <label>
+          <input type="checkbox" />
+          Me gustaría recibir noticias, encuestas y ofertas especiales de Epic Games.
+        </label>
+      </div>
+
+      <div class="checkbox-group">
+        <label>
+          <input type="checkbox" required />
+          He leído y acepto los <a href="#">términos de servicio</a>
+        </label>
+      </div>
+
+      <button type="submit" disabled>Crear cuenta</button>
+    </form>
+
+    <div class="footer-links">
+      <p><a href="#">Política de privacidad</a></p>
+      <p>¿Tienes una cuenta de Epic Games? <a href="#">Iniciar sesión</a></p>
+    </div>
+  </div>
+</body>
+</html>
